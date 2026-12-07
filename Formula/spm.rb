@@ -3,22 +3,22 @@
 class Spm < Formula
   desc "Skill and Plugin Manager — install AI-agent skills into every coding agent"
   homepage "https://github.com/hiadamhere/spm"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hiadamhere/spm/releases/download/v0.4.0/spm-0.4.0-osx-arm64.tar.gz"
-      sha256 "94fbce79a7934d0cc29c31ea01b25e6b520f54f29faabdc8fe228e0b936dc268"
+      url "https://github.com/hiadamhere/spm/releases/download/v0.5.0/spm-0.5.0-osx-arm64.tar.gz"
+      sha256 "13404f494a38f3ffcad497dabf9621d3ec110dd6feb1aa72b00cc9addf3ad7f0"
     else
-      url "https://github.com/hiadamhere/spm/releases/download/v0.4.0/spm-0.4.0-osx-x64.tar.gz"
-      sha256 "4f4b581a2deeb83e37331de4186fc96efda49381c54693c717a4bfc2a46ba9df"
+      url "https://github.com/hiadamhere/spm/releases/download/v0.5.0/spm-0.5.0-osx-x64.tar.gz"
+      sha256 "3dddb4e9632cd8bf8c28f72f2acd611980120649c52b7a77b3ba5720e5f055c6"
     end
   end
 
   on_linux do
-    url "https://github.com/hiadamhere/spm/releases/download/v0.4.0/spm-0.4.0-linux-x64.tar.gz"
-    sha256 "19255ceea80c4f13a60cacd3474c66b6fc87ecb407cbcdfabb14d4966a7de522"
+    url "https://github.com/hiadamhere/spm/releases/download/v0.5.0/spm-0.5.0-linux-x64.tar.gz"
+    sha256 "8863f1c72e46618f795c67a69e9022e9867b18d91223d47d55bca88db20813bf"
   end
 
   def install
